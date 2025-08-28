@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Blog preview card</title>
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- daisyUI cdn link  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main
+      class="bg-yellow-500 max-w-screen h-screen mx-auto grid place-content-center"
+    >
+      <div class="card bg-base-100 w-80 p-4 border shadow-card">
+        <figure>
+          <img
+            class="rounded-md"
+            src="./assets/images/illustration-article.svg"
+            alt="Shoes"
+          />
+        </figure>
+        <div class="mt-4">
+          <button class="btn bg-yellow-400 font-bold">Learning</button>
+          <p class="text-sm mt-2">Published 21 Dec 2023</p>
+          <h2 class="text-xl font-bold my-4">HTML & CSS foundations</h2>
+          <p class="text-sm text-gray-500">
+            These languages are the backbone of every website, defining
+            structure, content, and presentation.
+          </p>
+          <div class="flex items-center gap-5 mt-4">
+            <img
+              class="w-10 h-10"
+              src="./assets/images/image-avatar.webp"
+              alt=""
+            />
+            <h3 class="font-bold">Greg Hooper</h3>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
